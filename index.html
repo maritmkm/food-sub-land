@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>serveflow.io | Modern SaaS Solution</title>
+    <!-- Google Fonts: Plus Jakarta Sans for a tech feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="assets/serveflow_logo_final.png" alt="serveflow.io Logo" class="nav-logo-img">
+                <span class="nav-logo-text">serveflow<span class="dot">.io</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#metrics">Metrics</a>
+                <a href="#testimonials">Stories</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-secondary">Log In</a>
+                <a href="#contactModal" class="btn btn-primary modal-trigger">Contact</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="ri-menu-3-line"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <span class="badge">New v2.0 Released</span>
+                <h1>The Smartest Way to Manage Your <span class="gradient-text">Food Business.</span></h1>
+                <p class="hero-sub">Simplify your meal kit business with automated billing, smarter deliveries, and
+                    seamless growth tools.
+                </p>
+                <div class="hero-btns">
+                    <a href="#contactModal" class="btn btn-primary btn-lg modal-trigger">Contact Us <i
+                            class="ri-mail-send-line"></i></a>
+                    <a href="#" class="btn btn-outline btn-lg"><i class="ri-play-circle-line"></i> Watch Demo</a>
+                </div>
+                <div class="hero-trust">
+                    <span>Trusted by 4,000+ companies</span>
+                    <div class="rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image fade-in-up delay-200">
+                <div class="dashboard-mockup-wrapper">
+                    <img src="assets/image.png" alt="Dashboard Mockup" class="dashboard-mockup-img">
+                    <!-- Floating Elements for depth -->
+                    <div class="floating-card c-1">
+                        <i class="ri-check-line"></i>
+                        <div class="text-lines">
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Brands Section -->
+    <section class="brands">
+        <div class="container">
+            <p class="text-center text-muted">Powering next-gen tech companies</p>
+            <div class="brand-grid">
+                <!-- Using generic text for logos to keep it zero-dependency but styled -->
+                <h3 class="brand-logo">Acme<span>Corp</span></h3>
+                <h3 class="brand-logo">Global<span>Tect</span></h3>
+                <h3 class="brand-logo">Nebula<span>AI</span></h3>
+                <h3 class="brand-logo">Dev<span>Flow</span></h3>
+                <h3 class="brand-logo">Stratos<span>Cloud</span></h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Model Section (New) -->
+    <section class="data-model section-padding">
+        <div class="container">
+            <div class="model-grid">
+                <!-- Left Content -->
+                <div class="model-content fade-in-up">
+                    <h2>The Ultimate Data Model for <br>Go-to-Market Success</h2>
+                    <p class="model-sub">Leverage insights from your business, customer, and product data to drive and
+                        enhance your team's performance and success.</p>
+
+                    <div class="model-features">
+                        <div class="m-feature">
+                            <div class="mf-icon"><i class="ri-equalizer-line"></i></div>
+                            <div>
+                                <h4>Custom Attributes</h4>
+                                <p>Store and update any kind of data your business needs.</p>
+                            </div>
+                        </div>
+                        <div class="m-feature">
+                            <div class="mf-icon"><i class="ri-time-line"></i></div>
+                            <div>
+                                <h4>Activity Timelines</h4>
+                                <p>Get instant visibility into the full history of every interaction.</p>
+                            </div>
+                        </div>
+                        <div class="m-feature">
+                            <div class="mf-icon"><i class="ri-layout-masonry-line"></i></div>
+                            <div>
+                                <h4>Detailed Views</h4>
+                                <p>From basic to tables, visualize your data the way that works for you.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Visual -->
+                <div class="model-visual fade-in-up delay-200">
+                    <div class="visual-bg">
+                        <div class="visual-card">
+                            <div class="vc-header">
+                                <div class="vc-icon"><i class="ri-bank-line"></i></div>
+                                <span>Company</span>
+                            </div>
+                            <div class="vc-list">
+                                <div class="vc-item">
+                                    <div class="vc-left"><i class="ri-building-line"></i> Company</div>
+                                    <div class="vc-right">20 Availables</div>
+                                </div>
+                                <div class="vc-item">
+                                    <div class="vc-left"><i class="ri-menu-2-line"></i> Industry</div>
+                                    <div class="vc-right">10 Types</div>
+                                </div>
+                                <div class="vc-item">
+                                    <div class="vc-left"><i class="ri-map-pin-line"></i> Location</div>
+                                    <div class="vc-right">5 Countries</div>
+                                </div>
+                                <div class="vc-more">
+                                    <i class="ri-add-line"></i> 15 More Attributes
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div class="vc-btn-container">
+                            <button class="btn btn-primary btn-connect">
+                                <i class="ri-refresh-line"></i> Connect Now
+                            </button>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features section-padding">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <span class="subtitle">Features</span>
+                <h2>Everything you need to <br>scale your operations</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card fade-in-up delay-100">
+                    <div class="icon-box blue">
+                        <i class="ri-dashboard-3-line"></i>
+                    </div>
+                    <h3>Unified Dashboard</h3>
+                    <p>Track all your projects and team interactions in one centralized, customizable view.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-200">
+                    <div class="icon-box purple">
+                        <i class="ri-rocket-line"></i>
+                    </div>
+                    <h3>Automated Deployments</h3>
+                    <p>Push code to production with confidence using our CI/CD pipelines that just work.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-300">
+                    <div class="icon-box pink">
+                        <i class="ri-shield-check-line"></i>
+                    </div>
+                    <h3>Enterprise Security</h3>
+                    <p>Bank-grade encryption, SOC2 compliance, and SSO ensure your data stays safe.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-400">
+                    <div class="icon-box orange">
+                        <i class="ri-group-line"></i>
+                    </div>
+                    <h3>Real-time Collaboration</h3>
+                    <p>Edit documents, leave comments, and work together seamlessly in real-time.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-500">
+                    <div class="icon-box cyan">
+                        <i class="ri-bar-chart-box-line"></i>
+                    </div>
+                    <h3>Advanced Analytics</h3>
+                    <p>Gain deep insights into team performance and project bottlenecks with rich reports.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-600">
+                    <div class="icon-box green">
+                        <i class="ri-plug-line"></i>
+                    </div>
+                    <h3>200+ Integrations</h3>
+                    <p>Connect with Slack, GitHub, Jira, and all the tools your team already uses.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Metrics Section -->
+    <section id="metrics" class="metrics section-padding">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <span class="subtitle">Growth</span> <!-- Reverted to default theme color -->
+                <h2 style="color: #0f172a;">Our impact by the numbers</h2> <!-- Old Theme Dark -->
+                <p class="text-muted" style="color: #64748b; max-width: 600px; margin: 0 auto;">Trusted by thousands of
+                    teams to scale their operations reliability.</p> <!-- Old Theme Muted -->
+            </div>
+            <div class="metrics-grid">
+                <div class="metric-item fade-in-up">
+                    <h2 class="counter" data-target="10000">0</h2><span>+</span>
+                    <p>Active Users</p>
+                </div>
+                <div class="metric-item fade-in-up delay-200">
+                    <h2 class="counter" data-target="99">0</h2><span>.9%</span>
+                    <p>Uptime SLA</p>
+                </div>
+                <div class="metric-item fade-in-up delay-400">
+                    <h2 class="counter" data-target="24">0</h2><span>/7</span>
+                    <p>Expert Support</p>
+                </div>
+                <div class="metric-item fade-in-up delay-600">
+                    <h2 class="counter" data-target="500">0</h2><span>M+</span>
+                    <p>Requests Processed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <h2>Why our clients believe we’re the best</h2>
+                <p class="text-muted" style="max-width: 600px; margin: 0 auto;">Here are a few words from some of our
+                    happy customers.</p>
+            </div>
+            <div class="testimonial-grid-v2">
+                <!-- Card 1 -->
+                <div class="testimonial-card-v2 fade-in-up">
+                    <div class="card-header">
+                        <img src="https://ui-avatars.com/api/?name=Jennifer+T&background=ffd166&color=fff" alt="JT"
+                            class="avatar-v2">
+                        <div>
+                            <h4>Jennifer T</h4>
+                            <span>Operations Lead</span>
+                        </div>
+                    </div>
+                    <p class="quote-v2">"Draftr has completely transformed how our team handles design requests. The
+                        interface is remarkably clean and intuitive."</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="testimonial-card-v2 fade-in-up delay-100">
+                    <div class="card-header">
+                        <img src="https://ui-avatars.com/api/?name=Cameron+Wills&background=06d6a0&color=fff" alt="CW"
+                            class="avatar-v2">
+                        <div>
+                            <h4>Cameron Wills</h4>
+                            <span>Project Manager</span>
+                        </div>
+                    </div>
+                    <p class="quote-v2">"Best-in-class performance and a beautiful UI. It's the design tool we've been
+                        waiting for."</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="testimonial-card-v2 fade-in-up delay-200">
+                    <div class="card-header">
+                        <img src="https://ui-avatars.com/api/?name=Alexander&background=118ab2&color=fff" alt="A"
+                            class="avatar-v2">
+                        <div>
+                            <h4>Alexander</h4>
+                            <span>Product Manager</span>
+                        </div>
+                    </div>
+                    <p class="quote-v2">"Our design cycles are now measured in days rather than weeks. Draftr is a
+                        game-changer for fast-moving startups."</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="testimonial-card-v2 fade-in-up delay-300">
+                    <div class="card-header">
+                        <img src="https://ui-avatars.com/api/?name=Nina+Patel&background=ef476f&color=fff" alt="NP"
+                            class="avatar-v2">
+                        <div>
+                            <h4>Nina Patel</h4>
+                            <span>Founder</span>
+                        </div>
+                    </div>
+                    <p class="quote-v2">"Absolutely incredible tool. It's the only platform that combines powerful
+                        design features with real human collaboration."</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="testimonial-card-v2 fade-in-up delay-400">
+                    <div class="card-header">
+                        <img src="https://ui-avatars.com/api/?name=David&background=073b4c&color=fff" alt="D"
+                            class="avatar-v2">
+                        <div>
+                            <h4>David</h4>
+                            <span>CEO</span>
+                        </div>
+                    </div>
+                    <p class="quote-v2">"The collaborative features are where Draftr truly shines. We can iterate on
+                        complex layouts in real-time without any lag."</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="testimonial-card-v2 fade-in-up delay-500">
+                    <div class="card-header">
+                        <img src="https://ui-avatars.com/api/?name=Michael+D&background=118ab2&color=fff" alt="MD"
+                            class="avatar-v2">
+                        <div>
+                            <h4>Michael D</h4>
+                            <span>Creative Director</span>
+                        </div>
+                    </div>
+                    <p class="quote-v2">"The integration workflow is seamless. I can pull in assets from all our
+                        favorite platforms in seconds."</p>
+                </div>
+                <!-- Card 7 -->
+                <div class="testimonial-card-v2 fade-in-up delay-600">
+                    <div class="card-header">
+                        <img src="https://ui-avatars.com/api/?name=Emily&background=ffd166&color=fff" alt="E"
+                            class="avatar-v2">
+                        <div>
+                            <h4>Emily</h4>
+                            <span>Marketing Specialist</span>
+                        </div>
+                    </div>
+                    <p class="quote-v2">"Draftr makes it so easy for non-designers to provide feedback directly on the
+                        canvas. No more vague emails!"</p>
+                </div>
+                <!-- Card 8 -->
+                <div class="testimonial-card-v2 fade-in-up delay-700">
+                    <div class="card-header">
+                        <img src="https://ui-avatars.com/api/?name=Jonathan&background=06d6a0&color=fff" alt="J"
+                            class="avatar-v2">
+                        <div>
+                            <h4>Jonathan</h4>
+                            <span>Lead Developer</span>
+                        </div>
+                    </div>
+                    <p class="quote-v2">"Handoff has never been smoother. Exporting assets and getting CSS specs is now
+                        a one-click process."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <span class="subtitle">FAQ</span>
+                <h2>Common Questions</h2>
+            </div>
+            <div class="faq-container fade-in-up">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Is there a free trial available?
+                        <i class="ri-add-line icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a 14-day free trial with full access to all features on the Pro plan. No credit
+                            card required to start.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I cancel anytime?
+                        <i class="ri-add-line icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. You can cancel your subscription at any time from your account settings. We don't
+                            lock you into long-term contracts.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do you offer custom enterprise plans?
+                        <i class="ri-add-line icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, for larger teams with specific compliance or support needs, we offer Enterprise plans.
+                            Contact our sales team for more info.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How secure is my data?
+                        <i class="ri-add-line icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Security is our top priority. We use AES-256 encryption, regular third-party audits, and are
+                            SOC2 Type II compliant.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section-padding">
+        <div class="container">
+            <div class="cta-box fade-in-up">
+                <h2>Ready to elevate your workflow?</h2>
+                <p>Join thousands of developers building the future with serveflow.io.</p>
+                <div class="cta-btns">
+                    <a href="#" class="btn btn-primary btn-lg">Get Started Now</a>
+                    <a href="#" class="btn btn-outline-white btn-lg">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">serveflow<span class="dot">.io</span></a>
+                    <p>Designed for teams who want to move fast and break nothing.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Integrations</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Changelog</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Legal</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">Help Center</a>
+                    <a href="#">Status</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 serveflow.io Inc. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ri-twitter-x-line"></i></a>
+                    <a href="#"><i class="ri-github-fill"></i></a>
+                    <a href="#"><i class="ri-linkedin-fill"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal-overlay">
+        <div class="modal-content fade-in-up">
+            <button class="modal-close"><i class="ri-close-line"></i></button>
+            <div class="modal-header">
+                <h2>Get in Touch</h2>
+                <p>Fill out the form below and we'll get back to you shortly.</p>
+            </div>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="John Doe" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" placeholder="+1 (555) 000-0000">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" placeholder="How can we help you?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Send Message <i
+                        class="ri-send-plane-fill"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
